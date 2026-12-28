@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PS VISUALS — Freelancer & Video Editor. A creative portfolio showcasing video editing and digital content.">
+  <meta name="theme-color" content="#ffffff">
+  <title>PS VISUALS — Freelancer & Video Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101010;--muted:#777;--line:#e9e9e9;--soft:#f5f5f3;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:85px}
+    body{font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:800 23px "Space Grotesk",sans-serif;letter-spacing:-1px}
+    .brand span{color:#999}
+    .navlinks{display:flex;gap:30px;align-items:center;list-style:none}
+    .navlinks a{font-size:13px;font-weight:700}
+    .navlinks a:hover{opacity:.5}
+    .menu{display:none;border:0;background:none;font-size:27px;cursor:pointer}
+    .hero{min-height:650px;display:flex;align-items:center;padding:90px 0}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid #ddd;border-radius:99px;padding:8px 14px;font-size:10px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:#111}
+    h1,h2,h3,.brand{font-family:"Space Grotesk",sans-serif}
+    h1{font-size:clamp(52px,9vw,100px);line-height:.98;letter-spacing:-6px;margin:28px 0 22px}
+    h1 span{color:#999}
+    .hero p{max-width:570px;color:#666;font-size:16px;line-height:1.9}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid var(--ink);font-size:12px;font-weight:800;letter-spacing:.5px;transition:.2s}
+    .btn.primary{background:var(--ink);color:#fff}
+    .btn:hover{background:#444;color:#fff;border-color:#444}
+    section{padding:92px 0;border-top:1px solid var(--line)}
+    .label{font-size:10px;font-weight:800;letter-spacing:3px;color:#999;text-transform:uppercase;margin-bottom:14px}
+    .heading{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-2.5px;margin-bottom:22px}
+    .muted{color:#707070}
+    .aboutgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+    .aboutcopy{max-width:620px;line-height:1.9;color:#666}
+    .statement{background:#111;color:#fff;min-height:260px;padding:36px;display:flex;flex-direction:column;justify-content:space-between}
+    .statement strong{font:700 58px "Space Grotesk",sans-serif;letter-spacing:-4px}
+    .statement small{color:#aaa;letter-spacing:2px;font-size:10px;font-weight:700}
+    .services{background:var(--soft)}
+    .servicegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+    .service{background:#fff;border:1px solid #e8e8e8;padding:28px;min-height:175px;transition:.2s}
+    .service:hover{background:#111;color:#fff}
+    .service .num{font-size:11px;color:#999;letter-spacing:2px}
+    .service h3{font-size:22px;margin:18px 0 8px}
+    .service p{font-size:13px;color:#777;line-height:1.8}
+    .service:hover p{color:#bbb}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:34px}
+    .projectvisual{aspect-ratio:4/3;background:#eee;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .project:nth-child(2) .projectvisual{background:#e4e4e4}
+    .project:nth-child(3) .projectvisual{background:#d9d9d9}
+    .projectvisual:before{content:"";position:absolute;width:150px;height:150px;border:1px solid #c7c7c7;transform:rotate(35deg)}
+    .projectvisual span{font:700 25px "Space Grotesk",sans-serif;letter-spacing:-1px;z-index:1}
+    .projectinfo{padding:14px 2px}
+    .projectinfo h3{font-size:16px}
+    .projectinfo p{font-size:12px;color:#888;margin-top:4px}
+    .process{background:#111;color:#fff}
+    .process .label{color:#999}
+    .processgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:38px}
+    .step{border-top:1px solid #555;padding-top:18px}
+    .step b{font-size:11px;color:#999;letter-spacing:2px}
+    .step h3{font-size:20px;margin:14px 0 8px}
+    .step p{font-size:13px;color:#aaa;line-height:1.8}
+    .contactbox{background:var(--soft);padding:55px;text-align:center}
+    .contactbox .heading{max-width:700px;margin:0 auto 15px}
+    .contactbox p{color:#777}
+    .contactbox .actions{justify-content:center}
+    footer{padding:26px 0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#888;font-size:11px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media(max-width:760px){
+      .menu{display:block}
+      .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:22px 5%;flex-direction:column;align-items:flex-start;gap:20px}
+      .navlinks.open{display:flex}
+      .hero{min-height:570px;padding:75px 0}
+      h1{letter-spacing:-3px}
+      section{padding:68px 0}
+      .aboutgrid,.servicegrid,.projects,.processgrid{grid-template-columns:1fr}
+      .aboutgrid{gap:28px}
+      .statement{min-height:210px}
+      .contactbox{padding:38px 22px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">PS<span> VISUALS.</span></a>
+      <button class="menu" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="navlinks" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="reveal">
+        <div class="eyebrow"><i class="dot"></i> Creative digital portfolio</div>
+        <h1>CREATIVE<br>VISION.<br><span>REAL IMPACT.</span></h1>
+        <p>Welcome to PS VISUALS. I'm a Freelancer &amp; Video Editor focused on creating engaging videos and thoughtful digital content. Explore my work and creative approach.</p>
+        <div class="actions">
+          <a class="btn primary" href="#portfolio">EXPLORE MY WORK ↗</a>
+          <a class="btn" href="#contact">GET IN TOUCH</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap aboutgrid">
+        <div class="reveal">
+          <div class="label">01 / About</div>
+          <h2 class="heading">Ideas into<br>visual stories.</h2>
+          <p class="aboutcopy">I'm PS VISUALS — a Freelancer &amp; Video Editor. I enjoy shaping ideas into clear, engaging visual content. This portfolio is where I'll share selected projects, creative experiments and examples of my work.</p>
+        </div>
+        <div class="statement reveal">
+          <strong>PS.</strong>
+          <small>FREELANCER &nbsp;·&nbsp; VIDEO EDITOR</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="label">02 / Services</div>
+        <h2 class="heading">What I can create.</h2>
+        <div class="servicegrid">
+          <article class="service reveal"><span class="num">01 / VIDEO</span><h3>Video Editing</h3><p>Thoughtful cuts, pacing, transitions and storytelling for video content.</p></article>
+          <article class="service reveal"><span class="num">02 / SOCIAL</span><h3>Short-form Content</h3><p>Vertical video concepts for social media formats and online audiences.</p></article>
+          <article class="service reveal"><span class="num">03 / DESIGN</span><h3>Thumbnail Design</h3><p>Clear, eye-catching thumbnail concepts that communicate the video topic.</p></article>
+          <article class="service reveal"><span class="num">04 / CREATIVE</span><h3>Digital Content</h3><p>Creative visual presentation and content ideas for digital projects.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="wrap">
+        <div class="label">03 / Selected work</div>
+        <h2 class="heading">Portfolio in progress.</h2>
+        <p class="muted">Project previews will appear here. These spaces are ready for your own video samples and designs.</p>
+        <div class="projects">
+          <article class="project reveal"><div class="projectvisual"><span>PROJECT 01</span></div><div class="projectinfo"><h3>Video Editing</h3><p>Sample coming soon</p></div></article>
+          <article class="project reveal"><div class="projectvisual"><span>PROJECT 02</span></div><div class="projectinfo"><h3>Short-form Video</h3><p>Sample coming soon</p></div></article>
+          <article class="project reveal"><div class="projectvisual"><span>PROJECT 03</span></div><div class="projectinfo"><h3>Creative Design</h3><p>Sample coming soon</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="wrap">
+        <div class="label">04 / My process</div>
+        <h2 class="heading">Simple. Clear. Creative.</h2>
+        <div class="processgrid">
+          <div class="step reveal"><b>STEP 01</b><h3>Understand</h3><p>First, understand the idea, purpose and style of the project.</p></div>
+          <div class="step reveal"><b>STEP 02</b><h3>Create</h3><p>Build the visual content with care and attention to detail.</p></div>
+          <div class="step reveal"><b>STEP 03</b><h3>Refine</h3><p>Review the result and polish the final presentation.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contactbox reveal">
+          <div class="label">05 / Contact</div>
+          <h2 class="heading">Have a project in mind?</h2>
+          <p>Thanks for visiting PS VISUALS. Get in touch to discuss a creative project.</p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:pssen757@gmail.co">EMAIL ME ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> PS VISUALS. All rights reserved.</span>
+    <span>FREELANCER &amp; VIDEO EDITOR</span>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.textContent = isOpen ? "×" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+
+    document.querySelectorAll(".reveal").forEach(item => observer.observe(item));
+  </script>
+</body>
+</html>
